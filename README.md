@@ -1,40 +1,15 @@
-<div align="center">
-
-# Hi, I'm Jiawei Song 👋
-
-### Intelligent Agents
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=PhD+Student+%40+Chinese+Academy+of+Sciences;Exploring+Remote+Sensing+and+AI+Agents;Building+Intelligent+Geospatial+Systems" />
-
-</div>
-
----
-
-## 🧭 About Me
-
-- <img src="W020141016582676725624.jpg" width="18" height="18" alt="CAS"> PhD student at the **Chinese Academy of Sciences**
-- <img src="68747470733a2f2f7777772e75726f6e6764612e636f6d2f696d616765732f6e6f726d616c2f6d656469756d2f777568616e2d756e69766572736974792d6c6f676f2d3130323470782e706e67.png" width="18" height="18" alt="WHU"> Previously studied at **School of Remote Sensing and Information Engineering, Wuhan University**
-- 🛰️ Interested in **Intelligent Agents and Aerospace Embodied AI**
-- 🤖 Currently exploring **AI Agents and Reinforcement Learning**
-- 🔭 Building intelligent systems that connect spatial data with decision-making
-
-## 🔬 Research Interests
-
-`Computer Vision` · `Agentic Reinforcement Learning` · `Spatial Intelligence`
-
-
-## 🛠️ Tech Stack
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,js,vue,git,linux,docker,vscode" />
+  <img align="right" src="assets/institutions.svg" width="66" alt="Chinese Academy of Sciences and Wuhan University">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.gif">
+    <img src="assets/hello-light.gif" width="250" alt="Hi, I’m Jiawei Song">
+  </picture>
 </p>
 
----
+I’m a PhD student at the [Chinese Academy of Sciences](https://english.cas.cn/) in Beijing. My research focuses on **AI agents**.
 
-<div align="center">
+I received my B.Eng. from the **School of Remote Sensing and Information Engineering, [Wuhan University](https://en.whu.edu.cn/)**.
 
-### Turning geospatial data into intelligent decisions. 🌍
+#### Languages & tools
 
-![Profile Views](https://komarev.com/ghpvc/?username=JiaweiSong-bit&color=58a6ff&style=flat-square)
-
-</div>
+<img src="assets/tools.svg" width="294" alt="Python, PyTorch, C++, JavaScript, Vue, Git, Linux, Docker, and VS Code">
